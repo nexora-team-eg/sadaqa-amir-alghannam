@@ -1,7 +1,7 @@
 {
-  "name": "صدقة جارية — الحاج عامر الغانم",
+  "name": "صدقة جارية — عامر الغنام",
   "short_name": "صدقة جارية",
-  "description": "مسبحة وأذكار وقرآن مع متابعة الختمة، صدقة جارية على روح الحاج عامر الغانم. بلا إعلانات ولا تتبّع.",
+  "description": "مسبحة وأذكار وقرآن مع متابعة الختمة، صدقة جارية على روح عامر الغنام. بلا إعلانات ولا تتبّع.",
   "lang": "ar",
   "dir": "rtl",
   "start_url": "./",
@@ -11,8 +11,8 @@
   "background_color": "#FBF6EA",
   "theme_color": "#123A2C",
   "icons": [
-    { "src": "12-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "13-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "14-icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ]
 }
